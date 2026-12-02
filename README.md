@@ -5,7 +5,7 @@
 
 ### Aspiring Data Analyst | Turning Data into Insights
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=550&lines=Python+%7C+SQL+%7C+Data+Analytics;Exploring+Business+Intelligence;Learning.+Building.+Improving." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=550&lines=Python+%7C+SQL+%7C+Excel+%7C+Power BI+%7C+Data+Analytics;Exploring+Business+Intelligence;Learning.+Building.+Improving." alt="Typing SVG" />
 
 <br/>
 
