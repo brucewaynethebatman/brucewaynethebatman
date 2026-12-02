@@ -8,7 +8,6 @@
 <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=17&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Python+%7C+SQL+%7C+Excel+%7C+Power+BI;Exploring+Business+Intelligence;Learning.+Building.+Improving." alt="Typing SVG" />
 
 <br/>
-<br/>
 
 <a href="https://www.linkedin.com/in/lokesh-kumawat-b410262b8/">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
