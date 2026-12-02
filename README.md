@@ -86,13 +86,13 @@ Excel-based interactive sales dashboard analyzing sales trends, customer demogra
 </td>
 <td width="50%">
 
-### 🗄️ Retail Sales Analysis — SQL
+📊 Sales Business Performance Dashboard — Power BI
 
-Analyzing retail sales data using SQL queries to explore revenue, product performance, customer behavior and sales trends.
+An interactive two-page dashboard analyzing sales performance and profitability across products, countries, and business segments.
 
-**Tools:** MySQL, SQL
+Tools: Power BI, Power Query, DAX
 
-<a href="https://github.com/brucewaynethebatman/MySQL_retail_sales_p1">🔗 View Project</a>
+<a href="https://github.com/brucewaynethebatman/Power-bi-sales-performance-dashboard">🔗 View Project</a>
 
 </td>
 </tr>
